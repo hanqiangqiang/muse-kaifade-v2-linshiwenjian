@@ -1,0 +1,6 @@
+rc=0
+窗口 today 12-21 00:00~01:41 汇总 台次11 确认0 不明11 待查7
+huawei: 台次11 确认0 不明11 待查7 奖品{} 逐小时{'00': 6, '09': 3, '10': 1, '20': 1}
+xiaomi: 台次0 确认0 不明0 待查0 奖品{} 逐小时{}
+拉取错误: ['huawei 2026-12-23 拉取失败 rc=1', 'xiaomi 2026-12-21 拉取失败 rc=1']
+明细: /home/hatch/workspace/douyin-fudai/evidence-20261223-nightly/metrics-today-20261221.json

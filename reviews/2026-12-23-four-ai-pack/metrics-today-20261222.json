@@ -1,0 +1,170 @@
+{
+ "window": "today",
+ "from": "2026-12-22T00:00:00+08:00",
+ "to": "2026-12-23T01:42:36.635281+08:00",
+ "generated_at": "2026-12-23T01:42:36.635281+08:00",
+ "errors": [
+  "huawei 2026-12-22 拉取失败 rc=1",
+  "huawei 2026-12-23 拉取失败 rc=1"
+ ],
+ "devices": {
+  "huawei": {
+   "actions_in_window": 0,
+   "attempts": 0,
+   "confirmed": 0,
+   "unknown": 0,
+   "won": 0,
+   "lost": 0,
+   "hourly_attempts": {},
+   "prizes_confirmed": {},
+   "results_confirmed": {},
+   "pending_count": 0,
+   "pending": [],
+   "durations": {},
+   "top_enter_rooms": [],
+   "skip_missed_reasons": [],
+   "action_counts": {}
+  },
+  "xiaomi": {
+   "actions_in_window": 880,
+   "attempts": 5,
+   "confirmed": 0,
+   "unknown": 5,
+   "won": 0,
+   "lost": 0,
+   "hourly_attempts": {
+    "23": 5
+   },
+   "prizes_confirmed": {},
+   "results_confirmed": {},
+   "pending_count": 5,
+   "pending": [
+    {
+     "room": "陈伯(全能王)",
+     "draw_or_guard_ts": "2026-12-22T23:11:15+08:00",
+     "result": "开奖弹窗未读到结果，记待查"
+    },
+    {
+     "room": "陈伯(全能王)",
+     "draw_or_guard_ts": "2026-12-22T23:22:39+08:00",
+     "result": "开奖弹窗未读到结果，记待查"
+    },
+    {
+     "room": "陈伯(全能王)",
+     "draw_or_guard_ts": "2026-12-22T23:32:58+08:00",
+     "result": "开奖弹窗未读到结果，记待查"
+    },
+    {
+     "room": "陈伯(全能王)",
+     "draw_or_guard_ts": "2026-12-22T23:43:08+08:00",
+     "result": "开奖弹窗未读到结果，记待查"
+    },
+    {
+     "room": "陈伯(全能王)",
+     "draw_or_guard_ts": "2026-12-22T23:53:35+08:00",
+     "result": "开奖弹窗未读到结果，记待查"
+    }
+   ],
+   "durations": {
+    "进房": {
+     "n": 38,
+     "median_s": 2.2,
+     "max_s": 9.3
+    },
+    "等图标": {
+     "n": 19,
+     "median_s": 17.1,
+     "max_s": 30.4
+    },
+    "点图标": {
+     "n": 43,
+     "median_s": 9.9,
+     "max_s": 19.8
+    },
+    "退房": {
+     "n": 15,
+     "median_s": 5.4,
+     "max_s": 31.6
+    },
+    "确认": {
+     "n": 26,
+     "median_s": 21.4,
+     "max_s": 27.9
+    },
+    "参加": {
+     "n": 5,
+     "median_s": 3.2,
+     "max_s": 3.9
+    },
+    "查房": {
+     "n": 9,
+     "median_s": 56.1,
+     "max_s": 221.6
+    }
+   },
+   "top_enter_rooms": [
+    [
+     "陈伯(全能王)",
+     28
+    ],
+    [
+     "旭旭宝宝",
+     8
+    ],
+    [
+     "陈泽",
+     2
+    ]
+   ],
+   "skip_missed_reasons": [
+    [
+     "完整观察无福袋图标(连续1次), 无图标冷却, 8分钟后再查",
+     1
+    ],
+    [
+     "剩余18秒太紧不点参加，等开奖后读下一轮",
+     1
+    ]
+   ],
+   "action_counts": {
+    "通道断恢复": 3,
+    "触发检查": 2,
+    "显示配置": 4,
+    "已关注直播间检查": 2,
+    "刷视频": 11,
+    "用户提醒": 2,
+    "回列表路线": 15,
+    "查房发现": 222,
+    "协同": 29,
+    "进房": 38,
+    "等图标": 19,
+    "点图标": 54,
+    "日志节流摘要": 235,
+    "读奖品倒计时": 15,
+    "退房": 15,
+    "查房结果": 13,
+    "查房": 116,
+    "返房": 12,
+    "参加决策": 5,
+    "参加": 10,
+    "确认": 35,
+    "问题截图": 7,
+    "守房截图未确认": 5,
+    "守房/开奖": 5,
+    "跳过": 2,
+    "执行异常": 1,
+    "停抽": 1,
+    "runner结束": 1,
+    "停抽待命": 1
+   }
+  }
+ },
+ "total": {
+  "attempts": 5,
+  "confirmed": 0,
+  "unknown": 5,
+  "pending_count": 5,
+  "won": 0,
+  "lost": 0
+ }
+}
