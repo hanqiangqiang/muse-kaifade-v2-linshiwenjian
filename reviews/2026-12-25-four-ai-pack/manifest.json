@@ -1,0 +1,59 @@
+{
+ "end": "2026-12-25",
+ "cover": [
+  "2026-12-23",
+  "2026-12-24"
+ ],
+ "files": {
+  "README-材料说明.md": {
+   "bytes": 356,
+   "sha256": "089526c89ce17209"
+  },
+  "ledger-sections.md": {
+   "bytes": 31,
+   "sha256": "88ca594073036b90"
+  },
+  "logs-huawei-20261223.md": {
+   "bytes": 239443,
+   "sha256": "daf47a43f385997c"
+  },
+  "logs-xiaomi-20261223.md": {
+   "bytes": 167889,
+   "sha256": "09f66b83e5384de9"
+  },
+  "precompute-20261223.txt": {
+   "bytes": 433,
+   "sha256": "da4b43323520b25f"
+  },
+  "metrics-today-20261223.json": {
+   "bytes": 7942,
+   "sha256": "40e9216a44c06cdc"
+  },
+  "logs-huawei-20261224.md": {
+   "bytes": 1040183,
+   "sha256": "cab72fbade2bded2"
+  },
+  "logs-xiaomi-20261224.md": {
+   "bytes": 374638,
+   "sha256": "d53d4b58236da5b5"
+  },
+  "precompute-20261224.txt": {
+   "bytes": 563,
+   "sha256": "b6c57b6478aaac6e"
+  },
+  "metrics-today-20261224.json": {
+   "bytes": 11017,
+   "sha256": "d166d033a54345bf"
+  },
+  "versions.md": {
+   "bytes": 2343,
+   "sha256": "788505d1d0fb8d3d"
+  },
+  "unified-rules.md": {
+   "bytes": 22516,
+   "sha256": "e88ff8e648ffb80e"
+  }
+ },
+ "secret_scan_hits": [],
+ "packed_at": "2026-12-25T01:42:03.304239+08:00"
+}
