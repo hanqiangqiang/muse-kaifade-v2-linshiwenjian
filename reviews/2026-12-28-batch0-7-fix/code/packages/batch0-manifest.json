@@ -1,0 +1,84 @@
+{
+ "batch": 0,
+ "files": [
+  {
+   "file": "runner.py",
+   "bytes": 506240,
+   "sha256": "48f2ee2d831110a81dddf180fcd5a49c9833b8adf2f6a33dc587f6a328d85ffa"
+  },
+  {
+   "file": "maint.py",
+   "bytes": 21976,
+   "sha256": "0cd6321f4ec809c504cf1f365f00eccc51f5368fee27c35435d204a767ba9db3"
+  },
+  {
+   "file": "watchdog.py",
+   "bytes": 72487,
+   "sha256": "b78977a7f6036f977965abe3298207889620decee04c898d9981181537f14d20"
+  },
+  {
+   "file": "coord.py",
+   "bytes": 45919,
+   "sha256": "c8194966e6f015dfd9b91ce90958def70d317a8fc55723b1a0bbee278b0665e7"
+  },
+  {
+   "file": "config_check.py",
+   "bytes": 12270,
+   "sha256": "dabf60eea04f69deaa1f767c4a9b6f6c269b26c2f843ae8ea6c75cea26f9ed19"
+  },
+  {
+   "file": "device_lock.py",
+   "bytes": 16842,
+   "sha256": "e976e080433adb9913f76c9342c6626c1c6ccc22fbf7dac4d714df5df111c036"
+  },
+  {
+   "file": "log_throttle.py",
+   "bytes": 4962,
+   "sha256": "15694d9aa1b60f123e8893aca4f4f69b38ce0ad2f252cc8345044a2592a9e77f"
+  },
+  {
+   "file": "launch_runner.py",
+   "bytes": 1533,
+   "sha256": "9100b62ff440e9e5f9def8b7ce68885e4c66efd5ce71ef4000c38f6305d606aa"
+  },
+  {
+   "file": "browse.py",
+   "bytes": 7041,
+   "sha256": "a94479b5079ded7088ac51ef570f8765122bd182fb1dced8b66a2c699a536e37"
+  },
+  {
+   "file": "ocrpage.py",
+   "bytes": 370,
+   "sha256": "f02ba59c99ad68a0fe39935423a5e0b258962ba26ee7fe9158d02d0293a20a79"
+  },
+  {
+   "file": "display_profile.py",
+   "bytes": 22547,
+   "sha256": "419ce7b19d4c854aa8d7986374b24564e0b555b7396726b6b3213e924b4a6d83"
+  },
+  {
+   "file": "BASELINE-MANIFEST.md",
+   "bytes": 5331,
+   "sha256": "c3024e81ecbc596b64c4e37d3ca64c59bab822dab43a9ad1c216cc28d7d734ec"
+  },
+  {
+   "file": "BASELINE-MANIFEST.json",
+   "bytes": 9945,
+   "sha256": "4cb601bf9bcdfc9b786b87a05c8ae7219f6d99926e44f0af873297899668f9cb"
+  },
+  {
+   "file": "boot-recovery/boot_recovery_check.py",
+   "bytes": 1640,
+   "sha256": "90187521b1dccf3cb4572132c02caf3ef3db505f979b78c2ca020115be929b39"
+  },
+  {
+   "file": "boot-recovery/README.md",
+   "bytes": 835,
+   "sha256": "93b574475825700835c2eed71e59218daf7de026b518c199562129349a07797c"
+  }
+ ],
+ "rollback_note": "cf09f21a双台回滚点;纠正MANIFEST;严禁整目录互拷;启动器华为9100b62f小米a7efa1eb",
+ "switch": null,
+ "dependencies": [],
+ "config_diff": "无开关,基线清单纠正"
+}

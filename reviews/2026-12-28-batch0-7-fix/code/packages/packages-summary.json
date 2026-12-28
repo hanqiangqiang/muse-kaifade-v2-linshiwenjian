@@ -1,0 +1,50 @@
+{
+ "0": {
+  "tar": "packages/batch0.tar.gz",
+  "tar_sha256": "666c91f39ffc5342f2fbbd731baac31e43c5727f853886f7689879c6cee7562d",
+  "files": 15,
+  "missing": []
+ },
+ "1": {
+  "tar": "packages/batch1.tar.gz",
+  "tar_sha256": "cf52025cfdf9cd46181bf50e8703d0867b454372ab1acf764122489cebf16bef",
+  "files": 7,
+  "missing": []
+ },
+ "2": {
+  "tar": "packages/batch2.tar.gz",
+  "tar_sha256": "41cdc45118b854fd180601340137fc6957f9689d29b5a6c9c2bce3938a2aea65",
+  "files": 8,
+  "missing": []
+ },
+ "3": {
+  "tar": "packages/batch3.tar.gz",
+  "tar_sha256": "1f10f39f7eafa902d54afd6a7011bea558dda31b6fda533824ec940be0389854",
+  "files": 3,
+  "missing": []
+ },
+ "4": {
+  "tar": "packages/batch4.tar.gz",
+  "tar_sha256": "ec546b589b91a3baf9660d1e08db3f1b548695b0376a873a5dd7748df77f4eb0",
+  "files": 5,
+  "missing": []
+ },
+ "5": {
+  "tar": "packages/batch5.tar.gz",
+  "tar_sha256": "2786f6d5504a77e8d3c005258d00d3bc5031948621c9de311dfd41c76065a5c7",
+  "files": 4,
+  "missing": []
+ },
+ "6": {
+  "tar": "packages/batch6.tar.gz",
+  "tar_sha256": "bfa25568999bedc3a966fbef00ceff9e5a78483a8da0ac5a5fd968a82cc8148d",
+  "files": 4,
+  "missing": []
+ },
+ "7": {
+  "tar": "packages/batch7.tar.gz",
+  "tar_sha256": "d38460b1ecb257a15b3ae150364e38676462320790a4953c35d4cb0bc4f774d9",
+  "files": 9,
+  "missing": []
+ }
+}

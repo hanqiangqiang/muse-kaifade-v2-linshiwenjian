@@ -1,0 +1,31 @@
+{
+ "batch": 5,
+ "files": [
+  {
+   "file": "runner.py",
+   "bytes": 506240,
+   "sha256": "48f2ee2d831110a81dddf180fcd5a49c9833b8adf2f6a33dc587f6a328d85ffa"
+  },
+  {
+   "file": "schedule.py",
+   "bytes": 27478,
+   "sha256": "2165e403099c7198b3823ad5dc7ddab11030c19606d5b0f117258a311e5ed11f"
+  },
+  {
+   "file": "coord.py",
+   "bytes": 45919,
+   "sha256": "c8194966e6f015dfd9b91ce90958def70d317a8fc55723b1a0bbee278b0665e7"
+  },
+  {
+   "file": "config_check.py",
+   "bytes": 12270,
+   "sha256": "dabf60eea04f69deaa1f767c4a9b6f6c269b26c2f843ae8ea6c75cea26f9ed19"
+  }
+ ],
+ "rollback_note": "batch4已验才开batch5;错票/拆守房/丢队列停调度退回",
+ "switch": "batch5_enabled",
+ "dependencies": [
+  4
+ ],
+ "config_diff": "{\"batch5_enabled\": true} 严格布尔,字符串false/true不算开"
+}

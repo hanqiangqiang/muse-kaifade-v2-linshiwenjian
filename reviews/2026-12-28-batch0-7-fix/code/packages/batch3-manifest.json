@@ -1,0 +1,26 @@
+{
+ "batch": 3,
+ "files": [
+  {
+   "file": "runner.py",
+   "bytes": 506240,
+   "sha256": "48f2ee2d831110a81dddf180fcd5a49c9833b8adf2f6a33dc587f6a328d85ffa"
+  },
+  {
+   "file": "payconfirm.py",
+   "bytes": 28069,
+   "sha256": "bef35a41b54e75852353bb0046835f76d451494e53e9398c10c3f52f7dfac06d"
+  },
+  {
+   "file": "config_check.py",
+   "bytes": 12270,
+   "sha256": "dabf60eea04f69deaa1f767c4a9b6f6c269b26c2f843ae8ea6c75cea26f9ed19"
+  }
+ ],
+ "rollback_note": "batch2已生效才开batch3;错付/未发出报提交/重复/误确认/超限停操作保账本守房不带未决交易回旧付款",
+ "switch": "batch3_enabled",
+ "dependencies": [
+  2
+ ],
+ "config_diff": "{\"batch3_enabled\": true} 严格布尔,字符串false/true不算开"
+}

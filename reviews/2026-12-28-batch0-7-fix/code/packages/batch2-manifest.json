@@ -1,0 +1,49 @@
+{
+ "batch": 2,
+ "files": [
+  {
+   "file": "runner.py",
+   "bytes": 506240,
+   "sha256": "48f2ee2d831110a81dddf180fcd5a49c9833b8adf2f6a33dc587f6a328d85ffa"
+  },
+  {
+   "file": "stopguard.py",
+   "bytes": 43367,
+   "sha256": "473ba9f643cd800e25388905602dc28c4ff2f95966ca36a0999b82d9040da85b"
+  },
+  {
+   "file": "batch012.py",
+   "bytes": 9605,
+   "sha256": "6cc199a975eaa295a4802f0d96e120a7ac29473e6cc987e959a22bdd5f8528b9"
+  },
+  {
+   "file": "maint.py",
+   "bytes": 21976,
+   "sha256": "0cd6321f4ec809c504cf1f365f00eccc51f5368fee27c35435d204a767ba9db3"
+  },
+  {
+   "file": "watchdog.py",
+   "bytes": 72487,
+   "sha256": "b78977a7f6036f977965abe3298207889620decee04c898d9981181537f14d20"
+  },
+  {
+   "file": "shadow.py",
+   "bytes": 10357,
+   "sha256": "05d59ae58d699911f83fb7f0bac7d5c65e38cabe850e7c9b64eeacc94219a96b"
+  },
+  {
+   "file": "config_check.py",
+   "bytes": 12270,
+   "sha256": "dabf60eea04f69deaa1f767c4a9b6f6c269b26c2f843ae8ea6c75cea26f9ed19"
+  },
+  {
+   "file": "boot-recovery/boot_recovery_check.py",
+   "bytes": 1640,
+   "sha256": "90187521b1dccf3cb4572132c02caf3ef3db505f979b78c2ca020115be929b39"
+  }
+ ],
+ "rollback_note": "全部读者支持双文件后才开batch2;旧版只认stop先保全双文件生成兼容阻断再换回",
+ "switch": "batch2_enabled",
+ "dependencies": [],
+ "config_diff": "{\"batch2_enabled\": true} 严格布尔,字符串false/true不算开"
+}

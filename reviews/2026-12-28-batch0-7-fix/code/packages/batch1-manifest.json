@@ -1,0 +1,44 @@
+{
+ "batch": 1,
+ "files": [
+  {
+   "file": "runner.py",
+   "bytes": 506240,
+   "sha256": "48f2ee2d831110a81dddf180fcd5a49c9833b8adf2f6a33dc587f6a328d85ffa"
+  },
+  {
+   "file": "events.py",
+   "bytes": 21790,
+   "sha256": "c0eba7a028e415e35b202c0399cbb15f16986a08ddb9f03d02929f8afe7d87ac"
+  },
+  {
+   "file": "shadow.py",
+   "bytes": 10357,
+   "sha256": "05d59ae58d699911f83fb7f0bac7d5c65e38cabe850e7c9b64eeacc94219a96b"
+  },
+  {
+   "file": "stepframe.py",
+   "bytes": 20658,
+   "sha256": "eefee0ea93943fe491da88eeeeb2660b755ef8902a4358ab8e7c57305336420f"
+  },
+  {
+   "file": "bridge-huawei/bridge.py",
+   "bytes": 21043,
+   "sha256": "aa34d3475e7f8aa54cee8ce475085bf76f0cbc3ccc9fcc4d648a38a7462a66c7"
+  },
+  {
+   "file": "bridge-xiaomi/bridge.py",
+   "bytes": 21043,
+   "sha256": "a0eb3f4dffbe46ba489386baa9d5ee40ac8f691361abda5f9545c0d806436420"
+  },
+  {
+   "file": "config_check.py",
+   "bytes": 12270,
+   "sha256": "dabf60eea04f69deaa1f767c4a9b6f6c269b26c2f843ae8ea6c75cea26f9ed19"
+  }
+ ],
+ "rollback_note": "双桥各保留端口/序列号/设备参数,STEPFRAME_DIR双台分目录逐桥重启读回;缺帧无记录/串号/阻塞退本批",
+ "switch": "batch1_enabled",
+ "dependencies": [],
+ "config_diff": "{\"batch1_enabled\": true} 严格布尔,字符串false/true不算开"
+}

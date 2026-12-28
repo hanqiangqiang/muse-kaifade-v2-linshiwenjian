@@ -1,0 +1,270 @@
+{
+  "generated_for": "batch0 baseline manifest (isolated copy work-a, not deployed)",
+  "prev_correction": {
+    "actual": [
+      {
+        "size": 286516,
+        "sha256_prefix": "3d7bca6d"
+      },
+      {
+        "size": 252947,
+        "sha256_prefix": "4ad5e2d4"
+      }
+    ],
+    "void_manifest_records": [
+      {
+        "size": 506088,
+        "sha256_prefix": "3C04C831"
+      },
+      {
+        "size": 449200,
+        "sha256_prefix": "3A993D9F"
+      }
+    ],
+    "note": "旧 MANIFEST prev 记录作废, 不得用作回滚点"
+  },
+  "rollback_point": {
+    "runner_sha256_prefix": "cf09f21a",
+    "devices": [
+      "huawei",
+      "xiaomi"
+    ],
+    "note": "两台 cf09f21a 为回滚起点, 不用 prev"
+  },
+  "launchers": {
+    "huawei_sha256_prefix": "9100b62f",
+    "xiaomi_sha256_prefix": "a7efa1eb"
+  },
+  "device_files": {
+    "huawei_only": [
+      "browse.py",
+      "ocrpage.py"
+    ],
+    "xiaomi_only": [
+      "display_profile.py"
+    ],
+    "note": "严禁整目录互拷; 双桥仅端口/ADB_SERIAL默认值/BRIDGE_DEVICE 不同, 序列号值不抄录"
+  },
+  "credentials": {
+    "policy": "config.json/token.txt 等凭证文件只留本机, 不纳入包, 不抄值",
+    "included": false
+  },
+  "stop_lock": {
+    "note": "stop.lock 零字节锁不是停令; 停令只认 stop-user.json/stop-maintenance.json 双文件, 共锁文件 stop-files.lock"
+  },
+  "switch_dependencies": {
+    "batch3_enabled": "batch2_enabled",
+    "batch5_enabled": "batch4_enabled"
+  },
+  "files": [
+    {
+      "path": "runner.py",
+      "role": "batch0/1/2 接线",
+      "dependencies": "stopguard,shadow,events,config_check,batch012,coord",
+      "tests": "tests/test_wired_b2b3.py, tests/test_codex_a.py",
+      "launcher_or_process": "launch_runner.py(华为9100b62f)/小米启动器(a7efa1eb)",
+      "device_scope": "双台",
+      "local_original_size": 462032,
+      "local_original_sha256": "28eaec292470ffee568b8bcf41d4c7f102178e0283ba3d1fadfe676afc789b7d",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "maint.py",
+      "role": "batch2 停令写者",
+      "dependencies": "stopguard,config_check",
+      "tests": "tests/test_wired_maint.py, tests/test_codex_a.py",
+      "launcher_or_process": "maint CLI",
+      "device_scope": "双台",
+      "local_original_size": 21976,
+      "local_original_sha256": "0cd6321f4ec809c504cf1f365f00eccc51f5368fee27c35435d204a767ba9db3",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "watchdog.py",
+      "role": "batch2 停令/守房/故障",
+      "dependencies": "stopguard,config_check,batch012",
+      "tests": "tests/test_wired_watchdog.py, tests/test_codex_a.py",
+      "launcher_or_process": "watchdog 进程",
+      "device_scope": "双台",
+      "local_original_size": 72487,
+      "local_original_sha256": "b78977a7f6036f977965abe3298207889620decee04c898d9981181537f14d20",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "coord.py",
+      "role": "batch0 进程回报",
+      "dependencies": "config_check",
+      "tests": "tests/test_wired_coord.py, tests/test_codex_a.py",
+      "launcher_or_process": "runner import",
+      "device_scope": "双台",
+      "local_original_size": 44726,
+      "local_original_sha256": "0a3ca6a4189f34a2663a7cdec21062d9c02708bb4441d780ae6c8973db066db0",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "config_check.py",
+      "role": "开关严格布尔/依赖/预检/进程回报",
+      "dependencies": "-",
+      "tests": "tests/test_codex_a.py",
+      "launcher_or_process": "runner/maint/watchdog/coord/board 启动",
+      "device_scope": "双台",
+      "local_original_size": 12270,
+      "local_original_sha256": "dabf60eea04f69deaa1f767c4a9b6f6c269b26c2f843ae8ea6c75cea26f9ed19",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "stopguard.py",
+      "role": "batch2 停令双文件/守房/强停判定",
+      "dependencies": "-",
+      "tests": "tests/test_b2.py, tests/test_codex_a.py",
+      "launcher_or_process": "runner/maint/watchdog/boot-recovery",
+      "device_scope": "双台",
+      "local_original_size": 43367,
+      "local_original_sha256": "473ba9f643cd800e25388905602dc28c4ff2f95966ca36a0999b82d9040da85b",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "shadow.py",
+      "role": "batch1 影子分类",
+      "dependencies": "-",
+      "tests": "tests/test_batch1.py, tests/test_codex_a.py",
+      "launcher_or_process": "runner",
+      "device_scope": "双台",
+      "local_original_size": 10357,
+      "local_original_sha256": "05d59ae58d699911f83fb7f0bac7d5c65e38cabe850e7c9b64eeacc94219a96b",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "events.py",
+      "role": "batch1 三层分母独立事件",
+      "dependencies": "-",
+      "tests": "tests/test_batch1.py, tests/test_codex_a.py",
+      "launcher_or_process": "runner",
+      "device_scope": "双台",
+      "local_original_size": 21790,
+      "local_original_sha256": "c0eba7a028e415e35b202c0399cbb15f16986a08ddb9f03d02929f8afe7d87ac",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "stepframe.py",
+      "role": "batch1 步帧队列/清理",
+      "dependencies": "PIL(可选,失败保留原图)",
+      "tests": "tests/test_batch1.py, tests/test_codex_a.py",
+      "launcher_or_process": "双桥各自目录一份",
+      "device_scope": "双台分目录",
+      "local_original_size": 20658,
+      "local_original_sha256": "eefee0ea93943fe491da88eeeeb2660b755ef8902a4358ab8e7c57305336420f",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "batch012.py",
+      "role": "batch2 故障账本/券一次/重开导航判定",
+      "dependencies": "-",
+      "tests": "tests/test_codex_a.py",
+      "launcher_or_process": "runner/watchdog",
+      "device_scope": "双台",
+      "local_original_size": 9605,
+      "local_original_sha256": "6cc199a975eaa295a4802f0d96e120a7ac29473e6cc987e959a22bdd5f8528b9",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "bridge-huawei/bridge.py",
+      "role": "batch1 华为桥整帧先入队",
+      "dependencies": "stepframe(桥目录)",
+      "tests": "tests/test_bridge_offline.py, tests/test_codex_a.py",
+      "launcher_or_process": "华为桥进程 8765",
+      "device_scope": "华为",
+      "local_original_size": 21043,
+      "local_original_sha256": "aa34d3475e7f8aa54cee8ce475085bf76f0cbc3ccc9fcc4d648a38a7462a66c7",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "bridge-xiaomi/bridge.py",
+      "role": "batch1 小米桥整帧先入队",
+      "dependencies": "stepframe(桥目录)",
+      "tests": "tests/test_bridge_offline.py, tests/test_codex_a.py",
+      "launcher_or_process": "小米桥进程 8766",
+      "device_scope": "小米",
+      "local_original_size": 21043,
+      "local_original_sha256": "a0eb3f4dffbe46ba489386baa9d5ee40ac8f691361abda5f9545c0d806436420",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "boot-recovery/boot_recovery_check.py",
+      "role": "batch2 boot/旧定时双文件前置检查",
+      "dependencies": "stopguard",
+      "tests": "tests/test_codex_a.py",
+      "launcher_or_process": "boot-recovery/旧定时入口前置",
+      "device_scope": "双台",
+      "local_original_size": 1640,
+      "local_original_sha256": "90187521b1dccf3cb4572132c02caf3ef3db505f979b78c2ca020115be929b39",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "boot-recovery/README.md",
+      "role": "boot-recovery 说明/来源标注",
+      "dependencies": "-",
+      "tests": "tests/test_codex_a.py",
+      "launcher_or_process": "-",
+      "device_scope": "双台",
+      "local_original_size": 835,
+      "local_original_sha256": "93b574475825700835c2eed71e59218daf7de026b518c199562129349a07797c",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "launch_runner.py",
+      "role": "华为启动器",
+      "dependencies": "runner.py",
+      "tests": "-",
+      "launcher_or_process": "华为 9100b62f",
+      "device_scope": "华为",
+      "local_original_size": 1533,
+      "local_original_sha256": "9100b62ff440e9e5f9def8b7ce68885e4c66efd5ce71ef4000c38f6305d606aa",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "browse.py",
+      "role": "华为现场文件",
+      "dependencies": "-",
+      "tests": "-",
+      "launcher_or_process": "华为",
+      "device_scope": "华为(严禁整目录互拷)",
+      "local_original_size": 7041,
+      "local_original_sha256": "a94479b5079ded7088ac51ef570f8765122bd182fb1dced8b66a2c699a536e37",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "ocrpage.py",
+      "role": "华为现场文件",
+      "dependencies": "-",
+      "tests": "-",
+      "launcher_or_process": "华为",
+      "device_scope": "华为(严禁整目录互拷)",
+      "local_original_size": 370,
+      "local_original_sha256": "f02ba59c99ad68a0fe39935423a5e0b258962ba26ee7fe9158d02d0293a20a79",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "display_profile.py",
+      "role": "小米现场文件",
+      "dependencies": "-",
+      "tests": "-",
+      "launcher_or_process": "小米",
+      "device_scope": "小米(严禁整目录互拷)",
+      "local_original_size": 22547,
+      "local_original_sha256": "419ce7b19d4c854aa8d7986374b24564e0b555b7396726b6b3213e924b4a6d83",
+      "sanitized_archive_sha256": "unknown"
+    },
+    {
+      "path": "tests/test_codex_a.py",
+      "role": "Codex 反例测试(本组)",
+      "dependencies": "上述模块",
+      "tests": "-",
+      "launcher_or_process": "unittest",
+      "device_scope": "隔离副本",
+      "local_original_size": 26715,
+      "local_original_sha256": "71f4118fbacaf0b2f5b9944306444278e79d5191f74a0e76510a667d86169a0a",
+      "sanitized_archive_sha256": "unknown"
+    }
+  ]
+}

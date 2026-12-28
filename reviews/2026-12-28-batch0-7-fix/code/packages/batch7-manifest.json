@@ -1,0 +1,54 @@
+{
+ "batch": 7,
+ "files": [
+  {
+   "file": "runner.py",
+   "bytes": 506240,
+   "sha256": "48f2ee2d831110a81dddf180fcd5a49c9833b8adf2f6a33dc587f6a328d85ffa"
+  },
+  {
+   "file": "brushboard.py",
+   "bytes": 28588,
+   "sha256": "9e2e163d757462b84a9a9cd37a9f0fb295ae71a764cd3cfb3c61de49bbeecb8b"
+  },
+  {
+   "file": "board/board_preprocess.py",
+   "bytes": 53891,
+   "sha256": "3b996805a1ae6d418cf7e187719f6f732377c330ed9d27a26cb9b0649be8887a"
+  },
+  {
+   "file": "board/board_server.py",
+   "bytes": 98234,
+   "sha256": "4a5bf99baa811223ae9a87650e31f2dda3ab62e2bc721d36bd3ca2a9d649e1a4"
+  },
+  {
+   "file": "board/board_guard.py",
+   "bytes": 9187,
+   "sha256": "67ca0649d1dbc7d5e70e296fa8214bd859a5c26f68bf48d6bcd3ab74dd771dbb"
+  },
+  {
+   "file": "board/qwen_suggest.py",
+   "bytes": 3108,
+   "sha256": "ee6f86b9de8f44217a56c8a1a5b537eeebb0a9afa161cbcaddd258dc02d473a4"
+  },
+  {
+   "file": "phone/phone-state.sh",
+   "bytes": 3426,
+   "sha256": "49981eb3fe4a08430baa263426ca20eda8e593a64c5a76640ac51e8604d1ffde"
+  },
+  {
+   "file": "phone/heartbeat-phone.sh",
+   "bytes": 3987,
+   "sha256": "176e8ba79bb8f991da87117a00ae423e149d594ad3ba1c328cec745e2cbddcbf"
+  },
+  {
+   "file": "config_check.py",
+   "bytes": 12270,
+   "sha256": "dabf60eea04f69deaa1f767c4a9b6f6c269b26c2f843ae8ea6c75cea26f9ed19"
+  }
+ ],
+ "rollback_note": "runner/看板/手机分项验batch7;刷错时段/数字不符/修订异常禁用对应写入回退代码保留槽位与全部修订",
+ "switch": "batch7_enabled",
+ "dependencies": [],
+ "config_diff": "{\"batch7_enabled\": true} 严格布尔,字符串false/true不算开"
+}

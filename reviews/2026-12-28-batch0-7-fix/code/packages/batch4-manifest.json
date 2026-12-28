@@ -1,0 +1,34 @@
+{
+ "batch": 4,
+ "files": [
+  {
+   "file": "runner.py",
+   "bytes": 506240,
+   "sha256": "48f2ee2d831110a81dddf180fcd5a49c9833b8adf2f6a33dc587f6a328d85ffa"
+  },
+  {
+   "file": "entry.py",
+   "bytes": 27272,
+   "sha256": "52c166d2289e93041f5b494c289973773ce07d849e4ccdcf123cde14b3f3e03d"
+  },
+  {
+   "file": "coord.py",
+   "bytes": 45919,
+   "sha256": "c8194966e6f015dfd9b91ce90958def70d317a8fc55723b1a0bbee278b0665e7"
+  },
+  {
+   "file": "shadow.py",
+   "bytes": 10357,
+   "sha256": "05d59ae58d699911f83fb7f0bac7d5c65e38cabe850e7c9b64eeacc94219a96b"
+  },
+  {
+   "file": "config_check.py",
+   "bytes": 12270,
+   "sha256": "dabf60eea04f69deaa1f767c4a9b6f6c269b26c2f843ae8ea6c75cea26f9ed19"
+  }
+ ],
+ "rollback_note": "batch1/2证据保护已验再开batch4;身份串用/超预算/探活误关漏报警退,保留队列身份拒未证明别名",
+ "switch": "batch4_enabled",
+ "dependencies": [],
+ "config_diff": "{\"batch4_enabled\": true} 严格布尔,字符串false/true不算开"
+}
