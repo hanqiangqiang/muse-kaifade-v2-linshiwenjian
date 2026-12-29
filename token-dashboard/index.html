@@ -94,7 +94,7 @@ function render(){
  <div class="card"><h2>${sel} 详情${sel===today.date?'（进行中）':''}</h2>
   <div>输入 <b>${full(day.input)}</b> · 输出 <b>${full(day.output)}</b> · 合计 <b>${full(dayTot)}</b> · 占这段 ${pct(dayTot,total14)} · ${day.messages==null?'消息数未给':day.messages+' 条消息'}</div>
   <h2 style="margin-top:16px">这天按任务类型（输入+输出）</h2>
-  ${TYPES.map(([k,name])=>{const t=tmap[k]||{input:0,output:0};const v=t.input+t.output;return `<div class="trow"><span>${name}</span><span class="track"><i style="width:${dayTot?v/dayTot*100:0}%"></i></span><span class="num">${fmt(v)} · ${pct(v,dayTot)}</span></div>`}).join('')}
+  ${[...TYPES].sort((a,b)=>{const ta=tmap[a[0]]||{input:0,output:0},tb=tmap[b[0]]||{input:0,output:0};return (tb.input+tb.output)-(ta.input+ta.output)}).map(([k,name])=>{const t=tmap[k]||{input:0,output:0};const v=t.input+t.output;return `<div class="trow"><span>${name}</span><span class="track"><i style="width:${dayTot?v/dayTot*100:0}%"></i></span><span class="num">${fmt(v)} · ${pct(v,dayTot)}</span></div>`}).join('')}
   <div class="note">分类按程序记录的类型分，认不出的归「其他」，不硬分。</div></div>`;
  renderTransfers();
 }
