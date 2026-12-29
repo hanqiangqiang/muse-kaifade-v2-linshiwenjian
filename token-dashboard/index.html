@@ -55,7 +55,7 @@ const full=n=>n.toLocaleString('zh-CN');
 const pct=(a,b)=>b?(a/b*100).toFixed(1)+'%':'—';
 document.getElementById('upd').textContent=DATA.updatedAt.replace('T',' ').slice(0,16);
 function tabs(){document.getElementById('tabs').innerHTML=DATA.accounts.map(a=>
- `<button class="${a===acc?'on':''}" onclick="pick('${a.id}')">${a.label}</button>`).join('');}
+ `<button class="${a===acc?'on':''}" data-act="pick" data-arg="${a.id}">${a.label}</button>`).join('');}
 function pick(id){acc=DATA.accounts.find(a=>a.id===id);sel=null;render();}
 function setRange(r){range=r;render();}
 function pickDay(d){sel=d;render();}
@@ -85,9 +85,9 @@ function render(){
    <div class="note">输入 ${full(today.input)} · 输出 ${full(today.output)} · ${today.messages==null?'消息数未给':today.messages+' 条消息'}${yest?`<br>昨日全天输入 ${fmt(yest.input)}、输出 ${fmt(yest.output)}`:''}</div></div>
  </div>
  <div class="card"><h2>每日 token（柱可点，紫=输入 橙=输出）</h2>
-  <div class="range"><button class="${range===14?'on':''}" onclick="setRange(14)">近14天</button>
-  <button class="${range===999?'on':''}" onclick="setRange(999)">全部${acc.daily.length}天</button></div>
-  <div class="chart">${days.map(d=>{const t=d.input+d.output;return `<button class="col ${d.date===sel?'sel':''}" onclick="pickDay('${d.date}')" title="${d.date}">
+  <div class="range"><button class="${range===14?'on':''}" data-act="range" data-arg="14">近14天</button>
+  <button class="${range===999?'on':''}" data-act="range" data-arg="999">全部${acc.daily.length}天</button></div>
+  <div class="chart">${days.map(d=>{const t=d.input+d.output;return `<button class="col ${d.date===sel?'sel':''}" data-act="day" data-arg="${d.date}" title="${d.date}">
    <span class="v">${fmt(t)}</span><span class="stk"><span class="out" style="height:${d.output/max*100}%"></span><span class="in" style="height:${Math.max(d.input/max*100,1)}%"></span></span></button>`}).join('')}</div>
   <div class="labels">${days.map(d=>`<span>${d.date.slice(5)}</span>`).join('')}</div>
   <div class="note">这段最高：${peak.date} 输入 ${fmt(peak.input)}。最新一天为今日至今，未满一天（进行中）。记录自 ${acc.daily[0].date} 起，更早无记录不补数。</div></div>
@@ -102,8 +102,8 @@ function renderTransfers(){
  const days=acc.daily.slice(-range).map(d=>d.date);
  const label=tmode==='day'?sel:('当前周期 '+days[0]+' 至 '+days[days.length-1]);
  document.getElementById('tmode').innerHTML=
-  `<button class="${tmode==='day'?'on':''}" onclick="setTmode('day')">所选日 ${sel||''}</button>`+
-  `<button class="${tmode==='period'?'on':''}" onclick="setTmode('period')">当前周期（${range===14?'近14天':'全部'+acc.daily.length+'天'}）</button>`;
+  `<button class="${tmode==='day'?'on':''}" data-act="tmode" data-arg="day">所选日 ${sel||''}</button>`+
+  `<button class="${tmode==='period'?'on':''}" data-act="tmode" data-arg="period">当前周期（${range===14?'近14天':'全部'+acc.daily.length+'天'}）</button>`;
  const rows=DATA.transfers.filter(t=>{const ds=tmode==='day'?[sel]:days;return t.byDate?ds.some(d=>t.byDate[d]):ds.includes(t.date);});
  document.getElementById('transfers').innerHTML=(rows.length?'':'<p class="note">这个日期没有移交任务。</p>')+'<table><tr><th>任务</th><th>日期</th><th>移交方花费</th><th>h1850 花费（'+label+'）</th></tr>'+
  rows.map(t=>{
@@ -118,5 +118,7 @@ function renderTransfers(){
   return `<tr><td>${t.name}</td><td>${t.date}</td><td class="warn">${t.from}</td><td>${cell}</td></tr>`;
  }).join('')+'</table>';
 }
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,v=b.dataset.arg;
+ if(a==='pick')pick(v);else if(a==='range')setRange(+v);else if(a==='day')pickDay(v);else if(a==='tmode')setTmode(v);});
 render();
 </script></body></html>
